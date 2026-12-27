@@ -4,7 +4,7 @@
 
 **Before you hit record**
 
-- [ ] Open the live app: https://vedantps-fr.github.io/quietdesk/ (or `npm run preview` locally)
+- [ ] Open the app: run `npm run build` once, then `npm run preview` and open http://127.0.0.1:4173/ (the production build; the live URL https://vedantps-fr.github.io/quietdesk/ serves the same thing once it is published)
 - [ ] Use a clean browser window with no other tabs or bookmarks visible. Close notifications.
 - [ ] Hard-refresh once (Ctrl+F5) and wait until the top-right badge says **MiniLM-L6 · on-device** (first load downloads ~23 MB, then it's cached).
 - [ ] Go to **Settings → Reset demo data** so the inbox has 9 open tickets and no runs, approvals or precedents. Click **Desk**.
