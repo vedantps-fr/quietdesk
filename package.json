@@ -1,0 +1,39 @@
+{
+  "name": "quietdesk",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Quietdesk — an on-device, multi-agent support desk that resolves tickets end-to-end, cites its sources, verifies its own work, and escalates when it should.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fontsource-variable/figtree": "^5.2.5",
+    "@fontsource-variable/fraunces": "^5.2.5",
+    "@fontsource-variable/jetbrains-mono": "^5.2.5",
+    "@huggingface/transformers": "3.8.1",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "~5.7.2",
+    "vite": "^6.0.5",
+    "vitest": "^4.1.12"
+  },
+  "overrides": {
+    "sharp": "^0.35.5",
+    "tar": "^8.0.2"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true,
+    "protobufjs@7.6.6": true,
+    "onnxruntime-node@1.21.0": true
+  }
+}

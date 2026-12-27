@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+*.log
+
+# never commit local env files or captured media
+.env
+.env.*
+!.env.example
+*.mp4
+*.mov
+*.webm
