@@ -44,6 +44,8 @@ Every step is streamed into the **agent trace** on the right, so you can watch t
 
 On T-2001, T-2002, T-2003 and T-2004 the Critic deliberately rejects the first draft — the refund-timing clause isn't cited — and the Resolver revises it. That loop is the point, not a glitch: every refund you see has been through at least one objection.
 
+![Clear the queue: the whole sample inbox handled, with one refund parked for a manager](docs/screenshots/queue-cleared.png)
+
 ![Escalation with a brief instead of a reply](docs/screenshots/desk-escalated.png)
 
 ## Why this is not a prompt wrapper
