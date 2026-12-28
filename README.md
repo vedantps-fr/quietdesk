@@ -80,7 +80,7 @@ When a check fails, the Critic's objection goes back to the Resolver as a revisi
 | Tab | What it is for |
 | --- | --- |
 | **Desk** | The inbox, the ticket thread, the outcome report (reply, executed actions, expandable policy citations, Critic checks, "why") and the live agent trace. |
-| **Approvals** | The manager queue. Approving executes the parked write once and sends the approved reply (the customer-facing wording changes from "I've flagged this for a manager's review" to "A manager has approved your request"). Declining leaves the order untouched, escalates the ticket and is remembered. |
+| **Approvals** | The manager queue. Approving executes the parked write once and sends the approved reply (the customer-facing wording changes from "I've flagged this for a manager's review" to "a manager has approved your request"). Declining leaves the order untouched, escalates the ticket and is remembered. |
 | **Evals** | Runs the 14-case regression suite in your browser and shows pass rate, intent/outcome/action accuracy, citation coverage, auto-resolution rate, escalation precision/recall and latency. |
 | **Handbook** | The 8 policy documents and 29 clauses the desk is grounded in, searchable. |
 | **Settings** | Auto-refund limit, goodwill limit, Critic revision budget, step budget, write budget, and workspace export / import / reset. |

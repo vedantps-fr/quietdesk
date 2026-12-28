@@ -41,7 +41,7 @@ const DAMAGE_PATTERN =
 
 const TIMING_SENTENCE = "Refunds go back to your original payment method and usually appear within 5 to 10 business days.";
 export const PENDING_PHRASE = "I've flagged this for a manager's review.";
-export const APPROVED_PHRASE = "A manager has approved your request.";
+export const APPROVED_PHRASE = "a manager has approved your request.";
 
 const RETURNS_EXCEPTION = "POL-06 §2";
 

@@ -78,7 +78,7 @@
 
 > The Approvals tab is the manager queue. It shows the amount, why it needs a human, the policy clauses, and two versions of the reply: what would be sent, and the held draft.
 
-**Do:** point at **Reply if approved** vs **Held draft** — “A manager has approved your request” vs “I've flagged this for a manager's review”.
+**Do:** point at **Reply if approved** vs **Held draft** — “a manager has approved your request” vs “I've flagged this for a manager's review”.
 
 > Approving executes the parked write exactly once and sends the approved reply. Declining touches nothing, escalates the ticket, and is remembered as a precedent — the next similar request will go to a human even if it's inside the limits.
 

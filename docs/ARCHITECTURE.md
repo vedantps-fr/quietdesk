@@ -238,7 +238,7 @@ Eleven tools, split by side effect:
 `supervise(ctx, ticket, plan, verdict, customer, order, forceReasons)` returns `{ status, executedActions, approval, escalation }`:
 
 - **Escalate** if forced, if the plan says so, or if the verdict is missing/failed. Builds the brief from `plan.rationale` (`"… Next step: …"` convention split into `summary` and `suggestedNextStep`) plus reasons. **No ticket messages are added, no writes run.**
-- **Needs approval** if the plan parked a non-reply write. Creates an `ApprovalRequest` with action, args, amount, reasons, brief, citations, the held `draftReply`, and an `approvedReply` where the pending phrase is replaced by "A manager has approved your request." The ticket status becomes `needs_approval`.
+- **Needs approval** if the plan parked a non-reply write. Creates an `ApprovalRequest` with action, args, amount, reasons, brief, citations, the held `draftReply`, and an `approvedReply` where the pending phrase is replaced by "a manager has approved your request." The ticket status becomes `needs_approval`.
 - **Resolve** otherwise: checks the write budget (`maxWritesPerRun`), then executes writes in order with **ticket-scoped idempotency keys** (`${ticket.id}:${tool}:${target}`). A failed write stops the loop and escalates with the tool error as the reason. Every execution emits `tool_call` then `write` (or `tool_error`).
 
 Ticket-scoping is deliberate: a retry, double-click, replayed approval or a re-run of the same ticket maps onto the same key and returns the recorded result instead of moving money again. Re-running a fully refunded order is refused by `quote_refund` (`CONFLICT: … exceeds the $0 still refundable`) and escalates, which is also safe.

@@ -307,7 +307,7 @@ describe("Approval flow", () => {
     expect(rt.workspace.orders.find((o) => o.id === "ORD-1041")!.refundedCents).toBe(18900);
     const ticket = rt.workspace.tickets.find((t) => t.id === "T-2001")!;
     expect(ticket.status).toBe("resolved");
-    expect(ticket.messages[ticket.messages.length - 1].body).toContain("A manager has approved your request.");
+    expect(ticket.messages[ticket.messages.length - 1].body).toContain("on my own, a manager has approved your request.");
     expect(first.precedent.decision).toBe("approved");
 
     // Replaying the same approval decision must not refund twice.
