@@ -7,7 +7,7 @@ Built for the **Zyrelyx Global AI Hackathon** (Dec 2026). Everything runs in the
 ![Quietdesk desk view — a VIP return resolved with citations and a live agent trace](docs/screenshots/desk-resolved.png)
 
 - **Live app:** https://vedantps-fr.github.io/quietdesk/
-- **Demo video:** _link added at submission_
+- **Demo video:** https://youtu.be/dDZko5pLd-o (3 min walkthrough)
 - **Architecture & setup write-up:** [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
 
 ---
