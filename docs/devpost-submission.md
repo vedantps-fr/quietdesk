@@ -1,6 +1,6 @@
 # Zyrelyx Global AI Hackathon — Devpost submission copy
 
-Status: **DRAFT — project created on Devpost (`quietdesk-w5hve4`, id 1615181, draft submission 1370858), thumbnail + 6 gallery images uploaded. NOT submitted yet — waiting for the user's go-ahead.**
+Status: **SUBMITTED to Zyrelyx Global AI Hackathon on 29 Dec 2026, 07:28 IST** (Devpost shows SUBMITTED; project `quietdesk-w5hve4`, id 1615181, submission 1370858, public at https://devpost.com/software/quietdesk-w5hve4). Confirmation banner: "Project submitted! Continue to edit your project until the hackathon deadline: December 31, 2026 at 10:15am EST." Still editable until the deadline. Source ZIP (`Quietdesk-Source.zip`, 2.1 MB) uploaded on the Additional info step; video URL set on Project details (MCP create_project had not persisted it to the project — fixed on the web).
 Hackathon: Zyrelyx Global AI Hackathon (Devpost ID 32231, subdomain `zyrelyx-global-ai-hackathon`). Deadline 31 Dec 2026, 20:45 IST.
 Draft page: https://devpost.com/software/quietdesk-w5hve4
 Required by the host: working build + live deployment · source repo + architecture docs · technical walkthrough video · architecture & setup summary.
@@ -101,5 +101,6 @@ React, React DOM, Vite, TypeScript and Vitest (MIT); Hugging Face Transformers.j
 - [x] Demo video link live (YouTube)
 - [x] Devpost project created (`create_project`, 29 Dec 2026 ~07:18 IST) → `quietdesk-w5hve4`, draft submission 1370858
 - [x] Thumbnail (queue-cleared.png) + 6 gallery images uploaded
-- [ ] `submit_project` — only after the user's explicit go-ahead; then verify submitted state on the Devpost page
-- Note: the YouTube video is currently **Unlisted** (92 s). If Devpost refuses the submission because of video visibility, the user must set it to Public in YouTube Studio first.
+- [x] User go-ahead "submit" (29 Dec 2026 ~07:27 IST) → MCP `submit_project` refused (ZIP upload is web-only) → real-profile Firefox: uploaded `Quietdesk-Source.zip` on the Additional info step, saved Project overview, filled the missing video URL on Project details, ticked the Official Rules + Devpost ToS checkbox on the user's instruction, clicked **Submit project**
+- [x] Verified: banner "Project submitted!", manage page shows **SUBMITTED**, public page https://devpost.com/software/quietdesk-w5hve4 shows "SUBMITTED TO Zyrelyx Global AI Hackathon", embedded YouTube video, story, built-with, repo + live links, gallery. `get_project`: state `published`, submitted_at 2026-12-28T20:58:48-05:00 (= 29 Dec 2026 07:28:48 IST).
+- Video stayed **Unlisted** and Devpost accepted it.
